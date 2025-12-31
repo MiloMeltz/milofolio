@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Sarabun:wght@200;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Sarabun:wght@200;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS\style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Milofolio</title>
+</head>
+
+<body bgcolor="#FAFAFA">
+    <header>
+        <div class="top">
+            <div class="circle" >
+                <h1 class="lang">TH</h1>
+            </div>
+            <div class="circle">
+                <h1 class="lang">EN</h1>
+            </div>
+        </div>
+        
+        <h1 class="head">Portfolio</h1>
+        <p class="head-section">By Grittikul Nupalao</p>
+        
+    </header>
+
+    <section class="main">
+        <div class="left">
+            <h1 class="main-head">My Journey</h1>
+            <div class="main-content">
+                
+                <!-- *about me -->
+                    <div class="main-content-box" onclick="show('about')">
+                        <img src="img/user.png" alt="" class="main-content-img">
+                        <p class="main-content-title">about me</p>
+                    </div>
+
+                <!-- *skill -->
+                    <div class="main-content-box" onclick="show('skill')">
+                        <img src="img/coffee-19613.gif" alt="" class="main-content-img">
+                        <p class="main-content-title">skill</p>
+                    </div>
+
+                <!-- *project -->
+                    <div class="main-content-box" onclick="show('project')">
+                        <img src="img/coffee-19613.gif" alt="" class="main-content-img">
+                        <p class="main-content-title">project</p>
+                    </div>
+                
+
+                <!-- *contact -->
+                    <div class="main-content-box" onclick="show('contact')">
+                        <img src="img/contact-us.png" alt="" class="main-content-img">
+                        <p class="main-content-title">contact</p>
+                    </div>
+                
+            </div>
+        </div>
+        <div class="right" id="right">
+
+        <!-- *about -->
+            <div id="about" class="page active">
+                <h1 class="section">About me</h1>
+                <h3 class="head-content">Information</h3>
+                <p class="content">
+
+                    Name: Grittikul Nupalao<br>
+                    Nickname: Euro<br>
+                    Age: 18<br>
+                    Nationality: Thai<br>
+
+                </p>
+                <br>
+
+                <h3 class="head-content">Introduction</h3>
+                <p class="content">
+
+                    Hi, my name is Grittikul Nupalao. 
+                    I am currently a student at Theerakarn Banhong School. 
+                    My interest in computer science started with mathematics, a subject I truly enjoy. 
+                    Through learning math, I discovered that I like solving problems and exploring new ideas. 
+                    Computer science perfectly fits my interests because it involves logical thinking, problem-solving, and programming. 
+                    I enjoy writing code and learning how programs can be improved and developed over time. 
+                    In the future, I plan to study computer science at university and pursue a career as a programmer. 
+                    I am always motivated to learn new skills and continue developing myself in this field.
+                    
+                </p>
+                <p class="content">
+                    I enjoy learning new technologies and improving my problem-solving skills through practice and experimentation.
+                </p>
+            </div>
+
+        <!-- *skill -->
+            <div id="skill" class="page">
+                <h1 class="section">Skill</h1>
+                <p class="content">This is the skill section.</p>
+            </div>
+
+        <!-- *project -->
+            <div id="project" class="page">
+                <h1 class="section">Project</h1>
+                <p class="content">Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo illum nisi est ipsum impedit reprehenderit animi accusantium sit qui, aperiam quisquam veniam soluta suscipit aspernatur cumque excepturi delectus quibusdam laboriosam!</p>
+            </div>
+
+        <!-- *contact -->
+            <div id="contact" class="page">
+                <h1 class="section">Contact</h1>
+                <p class="content">
+                    <img src="img/email.png" alt="" class="contact-icon">
+                    Email: milomelt@gmail.com<br>
+                    <img src="img/phone-call.png" alt="" class="contact-icon">
+                    Phone: 061 197 4485<br>
+                    <img src="img/facebook.png" alt="" class="contact-icon">
+                    Facebook: Grittikul Nupalao<br>
+                    <img src="img/instagram.png" alt="" class="contact-icon">
+                    Instagram: xmilo_x<br>
+                    <img src="img/github.png" alt="" class="contact-icon">
+                    Github: Grittikul
+
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="cursor"></div>
+    
+    <script src="JS/script.js"></script>
+</body>
+
+</html> 
